@@ -12,7 +12,8 @@ Fletching Table:
 
 Furnace:
 > ![image](https://github.com/user-attachments/assets/7d527d25-20b6-440b-825b-5a7d4f6cea1b)
-_Note: Both Coal and Charcoal can be used, as well as the interchangeable stone types in the base game._
+
+> Note: Both Coal and Charcoal can be used, as well as the interchangeable stone types in the base game.
 
 Smithing Table:
 > ![image](https://github.com/user-attachments/assets/34c7ac5c-84e3-419f-820d-a200f468d9b2)
